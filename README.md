@@ -1,5 +1,5 @@
 # Duncan Gaurat - Portfolio Développeur d'applications
-Développeur orienté conception logicielle et outils métiers, spécialisé en Python et en conception d'applications robustes, maintenables et structurées. 
+Développeur orienté conception logicielle et outils métiers, spécialisé en Python et C#/.NET je crée des application robustes, maintenables, testés et structurées. 
 
 ---
 
@@ -7,7 +7,8 @@ Développeur orienté conception logicielle et outils métiers, spécialisé en 
 
 Issu d’un parcours en conception de produits industriels, j’ai développé une forte capacité d’analyse, de modélisation et de structuration des processus techniques.
 
-Au fil de mon expérience, j’ai conçu et automatisé plusieurs outils internes afin d’optimiser des flux métiers. Cette appétence pour la logique, la conception et la résolution de problématiques complexes m’a naturellement orienté vers le développement logiciel.
+Au fil de mon expérience, j’ai conçu et automatisé plusieurs outils internes afin d’optimiser des flux métiers : Création de configurateurs automatisé au sein de l'écosystème SolidWorks ; Refonte total de l'ERP Cegid PMI ; Transfert d'information inter-logiciel en XML ; Création d'un outil Excel complet utilisé pour la fabrication des produits ; Mise en place de passerelles de communication machine.
+Cette appétence pour la logique, la conception et la résolution de problématiques complexes m’a naturellement orienté vers le développement logiciel.
 
 Je me spécialise aujourd’hui en développement d’applications Python, avec une attention particulière portée à :
 - l’architecture logicielle
@@ -293,29 +294,29 @@ Objectif :
 Résoudre des bugs bloquants et ajouter une suite de tests sur une application Flask de gestion de compétitions de force et y ajouter une fonctionnalité de consultation des points des clubs.
 
 Bugs corrigés et fonctionnalité ajoutée :
-Correction d'une erreur 500 lors d'une connexion avec un email incorrect
-Correction de la non-déduction des points lors d'une réservation
-Ajout des conditions de validation des réservations (limite de 12 places, points suffisants, places disponibles, valeur positive)
-Ajout d'une route publique de consultation des points des clubs
+- Correction d'une erreur 500 lors d'une connexion avec un email incorrect
+- Correction de la non-déduction des points lors d'une réservation
+- Ajout des conditions de validation des réservations (limite de 12 places, points suffisants, places disponibles, valeur positive)
+- Ajout d'une route publique de consultation des points des clubs
 
 Mise en place d'une suite de tests complète :
-Tests unitaires : comportement isolé de chaque route
-Tests d'intégration : interactions entre les composants
-Tests fonctionnels : parcours utilisateur de bout en bout
-Tests de performance : validation des temps de réponse avec Locust (6 utilisateurs, < 5s chargement, < 2s mises à jour)
+- Tests unitaires : comportement isolé de chaque route
+- Tests d'intégration : interactions entre les composants
+- Tests fonctionnels : parcours utilisateur de bout en bout
+- Tests de performance : validation des temps de réponse avec Locust (6 utilisateurs, < 5s chargement, < 2s mises à jour)
 
 Compétences développées :
-Débogage d'une application web existante
-Conception et structuration d'une suite de tests multicouches
-Tests de performance avec Locust
-Mesure de la couverture de code avec coverage
-Respect des conventions PEP8 avec flake8
+- Débogage d'une application web existante
+- Conception et structuration d'une suite de tests multicouches
+- Tests de performance avec Locust
+- Mesure de la couverture de code avec coverage
+- Respect des conventions PEP8 avec flake8
 
 Technologies utilisées :
-Python 3 / Flask
-pytest / coverage
-Locust
-flake8
+- Python 3 / Flask
+- pytest / coverage
+- Locust
+- flake8
 
 Ce projet illustre ma capacité à intervenir sur une base de code existante, à identifier et corriger des bugs, et à mettre en place une stratégie de tests structurée et complète.
 
@@ -530,12 +531,15 @@ Développement d’un site vitrine personnel présentant mes projets, compétenc
 ---
 
 ## Ce que mes projets démontrent globalement
-- Capacité à concevoir une architecture logicielle claire
-- Structuration orientée objet
-- Respect des bonnes pratiques Python
-- Création d’outils métiers autonomes
-- Manipulation de données
-- Développement d’interfaces (CLI, GUI, Web)
+- Capacité à concevoir une architecture logicielle claire (MVC, MVT, REST, MVVM)
+- Structuration orientée objet et séparation des responsabilités
+- Respect des bonnes pratiques Python et adaptation à un nouvel écosystème (C#/.NET)
+- Mise en place de stratégies de tests structurées (unitaires, intégration, fonctionnels, performance)
+- Création d'outils métiers autonomes, nés de besoins concrets du terrain
+- Manipulation de données (web, bases de données, fichiers, géométrie 3D)
+- Développement d'interfaces (CLI, GUI desktop, Web, API)
+- Mise en production : conteneurisation, CI/CD et supervision des erreurs
+- Documentation technique et identification des limites d'une application
 
 ---
 
@@ -543,5 +547,6 @@ Développement d’un site vitrine personnel présentant mes projets, compétenc
 
 Duncan GAURAT 
 
-duncan.dev@outlook.fr
-📍 Lyon, France
+- duncan.dev@outlook.fr
+- [LinkedIn](https://www.linkedin.com/in/duncan-gaurat-440a98174/)
+- 📍Lyon, France
