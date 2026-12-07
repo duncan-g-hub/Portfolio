@@ -161,7 +161,7 @@ Technologies utilisées :
 - geometry3Sharp (géométrie et maillages)
 - xUnit
 
-Ce projet illustre ma capacité à concevoir une application métier complète en C#, à partir d'un besoin issu du terrain, avec une architecture testable et une attention portée à la fiabilité des résultats.
+Ce projet fait le lien entre mon expérience industrielle et le développement logiciel : une application métier complète en C#, née d'un besoin du terrain, avec une architecture testable et une attention constante à la fiabilité des résultats.
 
 ---
 
@@ -378,7 +378,7 @@ Technologies utilisées :
 - CSS3
 - flake8
 
-Ce projet illustre ma capacité à concevoir une application web full-stack structurée autour d'une architecture MVT et d'interactions utilisateurs complexes.
+À travers ce projet, j'ai conçu une application web full-stack complète, structurée autour d'une architecture MVT et d'interactions utilisateurs complexes.
 
 ---
 
@@ -420,7 +420,7 @@ Technologies utilisées :
 - python-decouple
 - flake8
 
-Ce projet illustre ma capacité à concevoir une API RESTful sécurisée, structurée et conforme aux bonnes pratiques de gestion des données personnelles.
+Sécurité, contrôle des accès et respect du RGPD sont au cœur de cette API, pensée dès sa conception pour protéger les données personnelles.
 
 ---
 
@@ -457,7 +457,7 @@ Technologies utilisées :
 - Locust
 - flake8
 
-Ce projet illustre ma capacité à intervenir sur une base de code existante, à identifier et corriger des bugs, et à mettre en place une stratégie de tests structurée et complète.
+Ce travail m'a appris à intervenir sur une base de code existante : identifier et corriger les bugs, puis fiabiliser l'application grâce à une stratégie de tests structurée et complète.
 
 ---
 
@@ -545,7 +545,7 @@ Technologies utilisées :
 - pytest
 - flake8
 
-Ce projet illustre ma capacité à reprendre une application existante, à améliorer son architecture, à mettre en place une chaîne CI/CD complète et à déployer une application web selon les bonnes pratiques de développement et d'exploitation.
+Ce projet couvre tout le cycle de vie d'une application : reprise du code existant, amélioration de l'architecture, mise en place une chaîne CI/CD complète et déploiement en production selon les bonnes pratiques de développement et d'exploitation.
 
 ---
 
