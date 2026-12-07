@@ -545,7 +545,7 @@ Technologies utilisées :
 - pytest
 - flake8
 
-Ce projet couvre tout le cycle de vie d'une application : reprise du code existant, amélioration de l'architecture, mise en place une chaîne CI/CD complète et déploiement en production selon les bonnes pratiques de développement et d'exploitation.
+Ce projet couvre tout le cycle de vie d'une application : reprise du code existant, amélioration de l'architecture, mise en place d'une chaîne CI/CD complète et déploiement en production selon les bonnes pratiques de développement et d'exploitation.
 
 ---
 
