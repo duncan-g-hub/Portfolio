@@ -107,7 +107,7 @@ Ces différents projets ont été réalisés dans le cadre de ma formation "Dév
 
 ### Books_to_scrape
 
-Repository : https://github.com/duncan-g-hub/P2_Books_to_scrape.git
+Repository : [Books_to_scrape](https://github.com/duncan-g-hub/P2_Books_to_scrape.git)
 
 Objectif : 
 Développer un système automatisé de surveillance des prix capable d’extraire, transformer et structurer les données d’un site e-commerce.
@@ -144,7 +144,7 @@ Ce projet met en avant ma capacité à concevoir un outil automatisé robuste et
 
 ### Chess_Tournament
 
-Repository : https://github.com/duncan-g-hub/P4_Chess_Tournament.git
+Repository : [Chess_Tournament](https://github.com/duncan-g-hub/P4_Chess_Tournament.git)
 
 Objectif :
 Développer une application locale permettant la gestion complète d’un tournoi d’échecs sans connexion internet.
@@ -175,7 +175,7 @@ Ce projet illustre ma capacité à concevoir une application métier structurée
 
 ### Front-end_JustStreamIt
 
-Repository : https://github.com/duncan-g-hub/P6_Front-end_JustStreamIt.git
+Repository : [JustStreamIt](https://github.com/duncan-g-hub/P6_Front-end_JustStreamIt.git)
 
 Objectif : 
 Développer une application web dynamique affichant en temps réel un classement de films à partir d’une API REST locale.
@@ -207,7 +207,7 @@ Ce projet démontre ma compréhension des architectures web et des échanges cli
 
 ### LITRevu_web_app
 
-Repository : https://github.com/duncan-g-hub/P9_LITRevu_web_app.git
+Repository : [LITRevu_web_app](https://github.com/duncan-g-hub/P9_LITRevu_web_app.git)
 
 Objectif : 
 Développer une application web communautaire permettant la publication et la consultation de critiques de livres et d'articles.
@@ -245,7 +245,7 @@ Ce projet illustre ma capacité à concevoir une application web full-stack stru
 
 ### SoftDesk_Support
 
-Repository : https://github.com/duncan-g-hub/P10_SoftDesk_Support.git
+Repository : [SoftDesk_Support](https://github.com/duncan-g-hub/P10_SoftDesk_Support.git)
 
 Objectif :
 Développer une API RESTful sécurisée permettant la remontée et le suivi de problèmes techniques liés à des projets logiciels, dans un contexte B2B.
@@ -287,7 +287,7 @@ Ce projet illustre ma capacité à concevoir une API RESTful sécurisée, struct
 
 ### Résolution de bugs Python — Application Güdlft
 
-Repository : https://github.com/duncan-g-hub/P11_Python_Testing.git
+Repository : [Python_Testing](https://github.com/duncan-g-hub/P11_Python_Testing.git)
 
 Objectif :
 Résoudre des bugs bloquants et ajouter une suite de tests sur une application Flask de gestion de compétitions de force et y ajouter une fonctionnalité de consultation des points des clubs.
@@ -324,7 +324,7 @@ Ce projet illustre ma capacité à intervenir sur une base de code existante, à
 
 ### Epic_Events_CRM
 
-Repository : https://github.com/duncan-g-hub/P12_CRM_Epic_Events.git
+Repository : [Epic_Events_CRM](https://github.com/duncan-g-hub/P12_CRM_Epic_Events.git)
 
 Objectif :
 Développer une application CRM en ligne de commande permettant la gestion complète des collaborateurs, clients, contrats et événements pour la société Epic Events.
@@ -365,7 +365,7 @@ Ce projet illustre ma capacité à concevoir une application métier complète e
 
 ### Orange_County_Lettings
 
-Repository : https://github.com/duncan-g-hub/P13_Orange_County_Lettings.git
+Repository : [Orange_County_Lettings](https://github.com/duncan-g-hub/P13_Orange_County_Lettings.git)
 
 Objectif :
 Réorganiser une application Django existante en une architecture modulaire afin d'améliorer sa maintenabilité, sa flexibilité et son évolutivité, tout en mettant en place une chaîne de déploiement automatisée et des outils de supervision.
@@ -413,7 +413,7 @@ Ce projet illustre ma capacité à reprendre une application existante, à amél
 
 ### ToDoList_App
 
-Repository : https://github.com/duncan-g-hub/ToDoList_App.git
+Repository : [ToDoList_App](https://github.com/duncan-g-hub/ToDoList_App.git)
 
 Objectif : 
 Concevoir une application desktop autonome de gestion de tâches avec persistance locale.
@@ -443,7 +443,7 @@ Ce projet reflète clairement mon orientation vers le développement d’applica
 
 ### Calculator_WPF_GUI
 
-Repository : https://github.com/duncan-g-hub/CSharp_Calculator_GUI.git
+Repository : [Calculator_WPF_GUI](https://github.com/duncan-g-hub/CSharp_Calculator_GUI.git)
 
 Objectif :
 Concevoir une application desktop de calculatrice avec interface graphique, en C# et WPF, afin de me familiariser avec l'écosystème .NET desktop et le paradigme XAML / code-behind.
