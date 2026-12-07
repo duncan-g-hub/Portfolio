@@ -568,6 +568,6 @@ Ce projet couvre tout le cycle de vie d'une application : reprise du code exista
 
 Duncan GAURAT
 
-- 📧 duncan.dev@outlook.fr
+- 📧 duncan.gaurat@outlook.fr
 - 💼 [LinkedIn](https://www.linkedin.com/in/duncan-gaurat-440a98174/)
 - 📍 Lyon, France
