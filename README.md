@@ -16,7 +16,7 @@ Je me spécialise aujourd’hui en développement d’applications Python, avec 
 - la structuration orientée objet
 - l’automatisation de processus
 
-Curieux d'explorer d'autres écosystèmes pour renforcer ma polyvalence, je développe également en parallèle mes compétences en C#/.NET.
+Curieux d'explorer d'autres écosystèmes pour renforcer ma polyvalence, je développe également en parallèle mes compétences en C#/.NET (voir [STL_3D_MeshCutter](#stl_3d_meshcutter)).
 
 Objectif : intégrer un poste de développeur logiciel junior afin de concevoir des applications utiles, robustes et évolutives.
 
@@ -26,7 +26,7 @@ Objectif : intégrer un poste de développeur logiciel junior afin de concevoir 
 
 ### Langages de programmation
 - Python (avancé)
-- C# (bases)
+- C# / .NET (intermédiaire)
 - JavaScript (bases)
 - SQL (bases)
 - HTML5 / CSS
@@ -42,6 +42,10 @@ Objectif : intégrer un poste de développeur logiciel junior afin de concevoir 
 - BeautifulSoup4
 - Requests
 - Pillow
+- WPF
+- CommunityToolkit.Mvvm
+- HelixToolkit.Wpf
+- geometry3Sharp
 
 ### Bases de données
 - SQLite
@@ -68,6 +72,7 @@ Objectif : intégrer un poste de développeur logiciel junior afin de concevoir 
 - Coverage
 - flake8
 - W3C Validator
+- xUnit
 
 ### Architecture & conception logicielle
 - Programmation Orientée Objet (POO)
@@ -84,6 +89,8 @@ Objectif : intégrer un poste de développeur logiciel junior afin de concevoir 
 - Conteneurisation d'applications
 - Déploiement continu (CI/CD)
 - Automatisation de processus
+- Architecture MVVM
+- Injection de dépendances
 
 ### Méthodes
 - Analyse fonctionnelle
@@ -469,6 +476,54 @@ Ce projet illustre ma capacité à sortir de l'écosystème Python pour aborder 
 
 ---
 
+### STL_3D_MeshCutter
+
+Repository : [STL_3D_MeshCutter](https://github.com/duncan-g-hub/STL_3D_MeshCutter.git)
+
+Objectif :
+Concevoir une application desktop Windows capable de découper un modèle 3D (fichier STL) en plusieurs pièces imprimables, afin de produire des objets plus grands que le volume d'impression d'une imprimante 3D.
+Projet né de mon expérience en bureau des méthodes, à la croisée de la conception industrielle et du développement logiciel.
+
+Architecture MVVM répartie en trois projets distincts :
+- MeshCutter.Core : logique métier indépendante de l'interface (chargement STL, découpe, fermeture des sections, validations, historique)
+- MeshCutter.App : application WPF (ViewModels, services injectés par interface, affichage 3D, mise en forme des messages et du CSV)
+- MeshCutter.Tests : plus de 330 tests automatisés sur le Core et les ViewModels
+
+Fonctionnalités principales :
+- Import de fichiers STL (ASCII ou binaire) et affichage 3D interactif (rotation, zoom)
+- Informations sur la pièce : dimensions, nombre de triangles, volume
+- Calcul indicatif du nombre de pièces nécessaires selon le volume d'impression et les marges
+- Rotation du modèle pour orienter la pièce avant la coupe
+- Découpe par un plan aligné sur un axe, avec prévisualisation en direct du plan dans la vue 3D
+- Reconstruction des faces de coupe pour obtenir des pièces fermées, donc imprimables
+- Contrôles avant découpe (maillage ouvert, position invalide ou trop proche d'un bord)
+- Une fenêtre par pièce, avec possibilité de recouper chaque pièce
+- Export STL de chaque pièce et export CSV de l'historique de filiation des pièces
+- Génération d'un exécutable Windows autonome (.exe)
+
+Compétences développées :
+- Conception d'une application WPF selon le pattern MVVM avec CommunityToolkit.Mvvm
+- Séparation stricte entre logique métier et interface
+- Manipulation de maillages 3D et géométrie (découpe par plan, fermeture de sections, calcul de volumes)
+- Adaptation et correction d'un composant d'une bibliothèque open source (geometry3Sharp)
+- Gestion de la culture invariante pour des exports reproductibles
+- Injection de dépendances par interfaces pour rendre les ViewModels testables
+- Mise en place d'une suite de tests xUnit avec des faux services (fakes)
+- Calcul des valeurs attendues des tests à la main, à partir d'échantillons de référence
+- Documentation technique et identification des limites connues
+
+Technologies utilisées :
+- C# / .NET 10 SDK
+- WPF / XAML
+- CommunityToolkit.Mvvm
+- HelixToolkit.Wpf (affichage 3D)
+- geometry3Sharp (géométrie et maillages)
+- xUnit
+
+Ce projet illustre ma capacité à concevoir une application métier complète en C#, à partir d'un besoin issu du terrain, avec une architecture testable et une attention portée à la fiabilité des résultats.
+
+---
+
 ### Website portfolio (à venir)
 Développement d’un site vitrine personnel présentant mes projets, compétences et parcours de manière interactive.
 
@@ -489,4 +544,4 @@ Développement d’un site vitrine personnel présentant mes projets, compétenc
 Duncan GAURAT 
 
 duncan.dev@outlook.fr
-📍 Franche-Comté, France
+📍 Lyon, France
